@@ -1,0 +1,20 @@
+[
+  {
+    "id": "A",
+    "ends": 90,
+    "next_start": 102,
+    "reset_min": 8
+  },
+  {
+    "id": "B",
+    "ends": 130,
+    "next_start": 137,
+    "reset_min": 10
+  },
+  {
+    "id": "C",
+    "ends": 200,
+    "next_start": 220,
+    "reset_min": 15
+  }
+]
