@@ -1,6 +1,6 @@
 # Find a projector changeover gap
 
-**Cinema projection** · [Watch the animated Workbench lesson](https://originchaindb.com/university/#3703) · [Market Store](https://originchaindb.com/university/animated/market-store/index.html#find-a-projector-changeover-gap)
+**Cinema projection** · [Watch the lesson in OriginChainDB Academy](https://originchaindb.com/academy/#3703)
 
 **Can the crew reset the screen between shows?** A cinema has seven minutes between two films. That sounds fine until you discover the crew needs ten to reset the screen.
 
